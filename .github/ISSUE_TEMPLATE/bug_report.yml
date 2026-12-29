@@ -60,3 +60,12 @@ body:
     attributes:
       label: Additional context
       description: Any other relevant information (config snippets, related issues, etc.).
+
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Before submitting
+      description: Issues are public. Logs and config often contain secrets.
+      options:
+        - label: I have removed secrets, tokens, passwords, public IP addresses and personal data from everything above.
+          required: true
